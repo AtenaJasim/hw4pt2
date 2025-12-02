@@ -1,0 +1,67 @@
+<!-- 
+Index.html file
+Atena Jasim
+Multiplication table generator base page with error message handeling
+and tabs for multiple multiplication tables
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Multiplication Table</title>
+    <meta charset="utf-8">
+    <link href="style/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/base/jquery-ui.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body> 
+    <div class="header">
+        <header class="solid">
+            <img src="images/multiplication.png" alt="multiplication sign"/>
+            <h1>Generate a Multiplication Table!</h1>
+            <img src="images/multiplication.png" alt="multiplication sign"/>
+        </header>
+    </div>
+    <div id="tabs">
+        <ul>
+            <li><a href="#tab-input">Input</a></li>
+        </ul>
+        <div id="tab-input">
+            <form id="multForm" novalidate>
+                <h2>Enter a range for the horizontal row of the table</h2>
+
+                <div class="field-group">
+                    <input type="number" id="horizontalInput1" name="horizontalInput1" placeholder="Enter first number">
+                    <div id="slider-horizontalInput1" class="slider"></div>
+
+                    <input type="number" id="horizontalInput2" name="horizontalInput2" placeholder="Enter last number">
+                    <div id="slider-horizontalInput2" class="slider"></div>
+                </div>
+
+                <h2>Enter a range for the vertical row of the table</h2>
+
+                <div class="field-group">
+                    <input type="number" id="verticalInput1" name="verticalInput1" placeholder="Enter first number">
+                    <div id="slider-verticalInput1" class="slider"></div>
+
+                    <input type="number" id="verticalInput2" name="verticalInput2" placeholder="Enter last number">
+                    <div id="slider-verticalInput2" class="slider"></div>
+                </div>
+
+                <p id="errorMsg"></p>
+
+                <button type="submit">Generate Table!</button>
+                <button type="button" id="deleteSelectedTabs">Delete Selected Tabs</button>
+            </form>
+            <div id="tableWrapper" class="table-wrapper">
+                <div id="tableContainer"></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="javascript/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+/*
+style.css file
+Atena Jasim
+This file styles the page to display the multiplication table and error messages
+as well as the tabs
+*/
+body {
+    background-color: rgb(227, 155, 255);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header img {
+    width: 5%;
+    height: 5%;
+}
+
+.field-group {
+    margin-bottom: 0.75rem;
+}
+
+.field-group label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+#errorMsg {
+    color: red;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+label.error {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 0.15rem;
+    display: block;
+}
+
+input.input-error {
+    border: 2px solid red;
+}
+
+.mult-table th {
+    background: rgb(240, 164, 228);
+}
+
+.mult-table tr:nth-child(even) td:nth-child(odd),
+.mult-table tr:nth-child(odd) td:nth-child(even) {
+    background: rgb(205, 247, 205);
+}
+
+.table-wrapper {
+    margin-top: 2rem;
+}
+
+button {
+    background-color: rgb(247, 191, 239);
+    padding: 10px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(238, 109, 219);
+}
+
+.slider {
+    margin: 0.25rem 0 1rem;
+}
+
+#tabs {
+    margin-top: 1.5rem;
+}
+
+#tabs .ui-tabs-nav li {
+    position: relative;
+    padding-right: 2rem;
+}
+
+#tabs .tab-close {
+    position: absolute;
+    right: 0.25rem;
+    top: 0.4rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#tabs .tab-close:hover {
+    color: #c00;
+}
+
+#deleteSelectedTabs {
+    margin-top: 1rem;
+}
+
+.table-panel {
+    margin-top: 1rem;
+}
